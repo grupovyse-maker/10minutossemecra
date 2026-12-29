@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacidade e reembolso</title>
+<style>body{font-family:'Segoe UI',system-ui,sans-serif;max-width:680px;margin:0 auto;padding:24px;line-height:1.6;color:#2b2118}</style></head>
+<body>
+<h1>Privacidade</h1>
+<p>O pagamento é processado pela Hotmart, que recolhe os dados da compra segundo a sua própria política. Usamos o e-mail da compra apenas para entregar os ficheiros e prestar apoio.</p>
+<p>Só ativamos cookies de medição de anúncios (Meta) se os aceitares. Podes recusar sem perder nada da página.</p>
+<p>Podes pedir para ver, corrigir ou apagar os teus dados através do e-mail de apoio. Também podes apresentar queixa à CNPD (Comissão Nacional de Proteção de Dados).</p>
+<h1>Reembolso</h1>
+<p>Tens 15 dias após a compra para pedir o reembolso, através da Hotmart ou do e-mail de apoio.</p>
+<p>Os ficheiros são para uso da tua família. Não podem ser revendidos nem partilhados.</p>
+<h1>Quem vende</h1>
+<p><span class="vendedor">[NOME E NIF/CNPJ DO VENDEDOR]</span> · <span class="email">[E-MAIL DE APOIO]</span></p>
+<p><a href="index.html">Voltar</a></p>
+<script src="config.js"></script>
+<script>
+var C = window.CONFIG || {};
+if (C.vendedor) document.querySelector('.vendedor').textContent = C.vendedor;
+if (C.email) document.querySelector('.email').innerHTML = '<a href="mailto:' + C.email + '?subject=10%20Minutos%20Sem%20Ecr%C3%A3">' + C.email + '</a>';
+</script>
+</body></html>

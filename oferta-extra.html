@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Antes de ires: letras, números e emoções</title>
+<style>
+:root{--t:#2b2118;--c:#fff6e6;--a:#e4572e;--v:#1f7a4d}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',system-ui,sans-serif;color:var(--t);background:#fff;line-height:1.5;font-size:17px}
+section{padding:40px 20px}.f{background:var(--c)}
+.w{max-width:680px;margin:0 auto;text-align:center}
+h1{font-size:clamp(28px,7vw,42px);line-height:1.15;margin-bottom:14px}
+h2{font-size:clamp(23px,5.5vw,30px);line-height:1.2;margin-bottom:20px}
+.btn{display:inline-block;background:var(--a);color:#fff;text-decoration:none;font-weight:700;padding:16px 30px;border-radius:40px;margin-top:20px;font-size:18px}
+.faixa{background:var(--t);color:#fff;text-align:center;padding:10px;font-size:14px;font-weight:600}
+.g{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:10px}
+.g img,.hero{width:100%;border:1px solid #e6dccb;border-radius:12px;background:#fff;box-shadow:0 6px 18px rgba(0,0,0,.08)}
+.hero{max-width:340px;margin:18px auto 0;display:block}
+ul{list-style:none;text-align:left;max-width:520px;margin:0 auto}
+li{padding:9px 0 9px 30px;position:relative}
+li:before{content:"✓";position:absolute;left:0;color:var(--v);font-weight:800}
+.nao li:before{content:"✕";color:var(--a)}
+table{width:100%;border-collapse:collapse;text-align:left}td{padding:10px;border-bottom:1px solid #e6dccb}td:last-child{text-align:right;font-weight:700}
+.p{border:2px solid #e6dccb;border-radius:18px;padding:24px;margin-top:16px;background:#fff}
+.p.top{border-color:var(--a)}
+.preco{font-size:40px;font-weight:800}
+.selo{display:inline-block;background:var(--a);color:#fff;border-radius:20px;padding:3px 12px;font-size:13px;font-weight:700}
+details{text-align:left;border-bottom:1px solid #e6dccb;padding:12px 0}summary{font-weight:700;cursor:pointer}
+footer{text-align:center;font-size:13px;padding:30px 20px;color:#776a5c}
+#cookies{position:fixed;left:10px;right:10px;bottom:10px;background:#fff;border:1px solid #ccc;border-radius:14px;padding:14px;font-size:14px;text-align:center;display:none}
+#cookies button{margin:8px 4px 0;padding:8px 16px;border-radius:20px;border:1px solid #999;background:#fff;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="faixa">A tua compra está feita. Antes de ires, vê isto.</div>
+<section class="f"><div class="w">
+  <h1>Queres juntar letras, números e emoções?</h1>
+  <p>Mais 50 atividades e um calendário das emoções de 30 dias, dos 4 aos 7 anos, para continuar os 10 minutos sem ecrã.</p>
+  <div class="g"><img src="img/letra.png" alt="Folha da letra B"><img src="img/emocao.png" alt="Folha das emoções"></div>
+</div></section>
+<section><div class="w">
+  <ul>
+    <li>As letras de A a Z, para passar por cima e escrever.</li>
+    <li>Os números de 0 a 20, para contar e pintar.</li>
+    <li>Emoções: reconhecer, desenhar e conversar.</li>
+    <li>Calendário das emoções: ao fim do dia, a criança desenha na cara como se sentiu.</li>
+  </ul>
+  <div class="preco" style="margin-top:20px">9,90 €</div>
+  <p>Pagamento único. PDF para imprimir.</p>
+  <!-- O código do funil de vendas da Hotmart (botões de aceitar e recusar) entra aqui -->
+  <div id="hotmart-funil"><a class="btn comprar" data-kit="upsell" href="#">Sim, quero juntar</a></div>
+</div></section>
+<footer>
+  10 Minutos Sem Ecrã · Vendedor: <span class="vendedor">[NOME E NIF/CNPJ DO VENDEDOR]</span> · <span class="email">[E-MAIL DE APOIO]</span><br>
+  <a href="privacidade.html">Privacidade e reembolso</a>
+</footer>
+<script src="config.js"></script>
+<script>
+var C = window.CONFIG || {};
+document.querySelectorAll('.comprar').forEach(function(a){ var u = C[a.dataset.kit]; if (u) a.href = u; });
+if (C.vendedor) document.querySelector('.vendedor').textContent = C.vendedor;
+if (C.email) document.querySelector('.email').innerHTML = '<a href="mailto:' + C.email + '?subject=10%20Minutos%20Sem%20Ecr%C3%A3">' + C.email + '</a>';
+</script>
+</body>
+</html>
