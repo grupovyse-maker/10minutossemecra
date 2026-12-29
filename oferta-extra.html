@@ -49,8 +49,10 @@ footer{text-align:center;font-size:13px;padding:30px 20px;color:#776a5c}
   </ul>
   <div class="preco" style="margin-top:20px">9,90 €</div>
   <p>Pagamento único. PDF para imprimir.</p>
-  <!-- O código do funil de vendas da Hotmart (botões de aceitar e recusar) entra aqui -->
-  <div id="hotmart-funil"><a class="btn comprar" data-kit="upsell" href="#">Sim, quero juntar</a></div>
+  <!-- Funil de vendas da Hotmart "Kit PT + Letras e Emocoes" (botões de aceitar e recusar) -->
+  <div id="hotmart-sales-funnel"></div>
+  <script src="https://checkout.hotmart.com/lib/hotmart-checkout-elements.js"></script>
+  <script>checkoutElements.init('salesFunnel').mount('#hotmart-sales-funnel')</script>
 </div></section>
 <footer>
   10 Minutos Sem Ecrã · Vendedor: <span class="vendedor">[NOME E NIF/CNPJ DO VENDEDOR]</span> · <span class="email">[E-MAIL DE APOIO]</span><br>
